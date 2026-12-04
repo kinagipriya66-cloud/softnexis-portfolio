@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Priya Kinagi for development opportunities and collaborations.">
+    <title>Contact | Priya Kinagi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+    <a href="index.html" class="logo">Priya<span>.</span></a>
+
+    <button class="menu-toggle" id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <main>
+
+        <!-- Contact Heading -->
+        <section class="page-heading container">
+            <p class="section-subtitle">LET'S CONNECT</p>
+            <h1>Contact <span>Me</span></h1>
+            <p>Have an opportunity or project in mind? Let's talk!</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section container">
+
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+
+                <p>
+                    I am always interested in learning opportunities,
+                    internships, professional connections and exciting projects.
+                    Feel free to reach out!
+                </p>
+
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <a href="mailto:kinagipriya66@gmail.com">
+                        kinagipriya66@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/priya-kinagi-119468384/"
+                       target="_blank" rel="noopener noreferrer">
+                        Visit My LinkedIn Profile
+                    </a>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Location</h3>
+                    <p>India</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <h2>Send Me a Message</h2>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject"
+                               placeholder="Enter subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn primary-btn">
+                        Send Message
+                    </button>
+
+                    <p id="formStatus" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Priya Kinagi. All Rights Reserved.</p>
+            <p>Designed and Developed with passion.</p>
+        </div>
+    </footer>
+
+   <script>
+    // Contact Form
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value;
+
+        document.getElementById("formStatus").textContent =
+            "Thank you, " + name +
+            "! This is a demo form. No message has been sent.";
+
+        contactForm.reset();
+    });
+
+    // Hamburger Menu
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+
+        const isExpanded = navLinks.classList.contains("active");
+
+        menuToggle.setAttribute("aria-expanded", isExpanded);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isExpanded ? "Close navigation menu" : "Open navigation menu"
+        );
+
+        menuToggle.textContent = isExpanded ? "✕" : "☰";
+    });
+</script>
+
+</body>
+</html>

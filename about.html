@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Priya Kinagi, her education, skills and projects.">
+    <title>About Me | Priya Kinagi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+    <a href="index.html" class="logo">Priya<span>.</span></a>
+
+    <button class="menu-toggle" id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+    </header>
+
+    <main>
+        <section class="page-heading container">
+            <p class="section-subtitle">GET TO KNOW ME</p>
+            <h1>About <span>Me</span></h1>
+            <p>Discover my journey, technical skills and passion for development.</p>
+        </section>
+
+        <section class="about-section container">
+            <div class="about-content">
+                <h2>Who Am I?</h2>
+
+                <p>
+                    Hello! I'm Priya Kinagi, an aspiring Full Stack Web Developer
+                    passionate about creating useful and attractive web applications.
+                </p>
+
+                <p>
+                    I enjoy working with frontend and backend technologies,
+                    solving problems and continuously improving my technical skills.
+                    I believe in learning through practical projects and hands-on experience.
+                </p>
+
+                <p>
+                    My goal is to grow as a developer and contribute to building
+                    reliable, user-friendly software solutions.
+                </p>
+            </div>
+
+            <div class="about-highlight">
+                <h3>My Development Approach</h3>
+                <ul>
+                    <li>Continuous learning</li>
+                    <li>Clean and organized code</li>
+                    <li>Responsive web design</li>
+                    <li>Problem-solving mindset</li>
+                    <li>Teamwork and collaboration</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="education-section">
+            <div class="container">
+                <p class="section-subtitle">MY BACKGROUND</p>
+                <h2 class="section-title">Education & Learning</h2>
+
+                <div class="timeline-card">
+                    <h3>Computer Applications / Computer Engineering</h3>
+                    <p>
+                        Building knowledge in programming, web development,
+                        databases and software development.
+                    </p>
+                    <span>Academic Learning</span>
+                </div>
+
+                <div class="timeline-card">
+                    <h3>Practical Technical Learning</h3>
+                    <p>
+                        Developing projects and strengthening my skills
+                        through hands-on coding and internship tasks.
+                    </p>
+                    <span>Projects & Internships</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container experience-section">
+            <p class="section-subtitle">WHAT I CAN DO</p>
+            <h2 class="section-title">Technical Expertise</h2>
+
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <h3>Frontend Development</h3>
+                    <p>HTML5, CSS3, JavaScript, Bootstrap and React JS.</p>
+                </div>
+
+                <div class="expertise-card">
+                    <h3>Backend Development</h3>
+                    <p>Python, PHP and REST API fundamentals.</p>
+                </div>
+
+                <div class="expertise-card">
+                    <h3>Database Management</h3>
+                    <p>MySQL and database operations.</p>
+                </div>
+
+                <div class="expertise-card">
+                    <h3>Development Tools</h3>
+                    <p>VS Code, Git and GitHub.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-cta container">
+            <h2>Let's Build Something Together!</h2>
+            <p>Have a project idea or an opportunity to discuss?</p>
+            <a href="contact.html" class="btn primary-btn">Get In Touch</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© 2026 Priya Kinagi. All Rights Reserved.</p>
+            <p>Designed and Developed with passion.</p>
+        </div>
+    </footer>
+
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
+
+        const isExpanded = navLinks.classList.contains("active");
+        menuToggle.setAttribute("aria-expanded", isExpanded);
+        menuToggle.setAttribute(
+            "aria-label",
+            isExpanded ? "Close navigation menu" : "Open navigation menu"
+        );
+
+        menuToggle.textContent = isExpanded ? "✕" : "☰";
+    });
+</script>
+</body>
+</html>
