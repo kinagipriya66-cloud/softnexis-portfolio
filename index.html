@@ -1,15 +1,19 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Priya Kinagi - Full Stack Web Developer Portfolio">
+
     <title>Priya Kinagi | Developer Portfolio</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- CSS File -->
@@ -21,26 +25,32 @@
     <!-- Navigation Bar -->
     <header>
         <nav class="navbar">
-    <a href="index.html" class="logo">Priya<span>.</span></a>
 
-    <button class="menu-toggle" id="menu-toggle"
-            aria-label="Open navigation menu"
-            aria-expanded="false">
-        ☰
-    </button>
+            <a href="index.html" class="logo">Priya<span>.</span></a>
 
-    <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Main Content -->
     <main>
+
+        <!-- Hero Section -->
         <section class="hero container">
+
             <div class="hero-content">
+
                 <p class="intro-text">HELLO, I'M</p>
 
                 <h1>Priya Kinagi</h1>
@@ -55,8 +65,10 @@
 
                 <div class="hero-buttons">
                     <a href="about.html" class="btn primary-btn">Explore My Work</a>
+
                     <a href="contact.html" class="btn secondary-btn">Contact Me</a>
                 </div>
+
             </div>
 
             <div class="hero-image">
@@ -64,15 +76,20 @@
                     <span>PK</span>
                 </div>
             </div>
+
         </section>
 
         <!-- Skills Section -->
         <section class="skills-section">
+
             <div class="container">
+
                 <p class="section-subtitle">WHAT I WORK WITH</p>
+
                 <h2 class="section-title">My Technical Skills</h2>
 
                 <div class="skills-grid">
+
                     <div class="skill-card">HTML5</div>
                     <div class="skill-card">CSS3</div>
                     <div class="skill-card">JavaScript</div>
@@ -81,78 +98,113 @@
                     <div class="skill-card">React JS</div>
                     <div class="skill-card">Bootstrap</div>
                     <div class="skill-card">REST API</div>
+
                 </div>
+
             </div>
+
         </section>
 
         <!-- Projects Section -->
         <section class="projects-section container">
+
             <p class="section-subtitle">MY RECENT WORK</p>
+
             <h2 class="section-title">Featured Projects</h2>
 
             <div class="projects-grid">
 
                 <article class="project-card">
+
                     <h3>Client Portal System</h3>
+
                     <p>
                         A web-based platform that allows clients to manage
                         projects, documents, invoices and support requests.
                     </p>
+
                     <span>HTML | CSS | JavaScript</span>
+
                 </article>
 
                 <article class="project-card">
+
                     <h3>Jewellery Website</h3>
+
                     <p>
                         A responsive jewellery website developed to showcase
                         products with an attractive and user-friendly design.
                     </p>
+
                     <span>HTML | CSS | JavaScript</span>
+
                 </article>
 
                 <article class="project-card">
+
                     <h3>Inventory Management System</h3>
+
                     <p>
                         An inventory and billing application for managing
                         products, customers, purchases and sales.
                     </p>
+
                     <span>PHP | MySQL | Bootstrap</span>
+
                 </article>
 
             </div>
 
             <div class="center-button">
-                <a href="about.html" class="btn primary-btn">Know More About Me</a>
+
+                <a href="about.html" class="btn primary-btn">
+                    Know More About Me
+                </a>
+
             </div>
+
         </section>
+
     </main>
 
     <!-- Footer -->
     <footer>
+
         <div class="container footer-content">
+
             <p>© 2026 Priya Kinagi. All Rights Reserved.</p>
+
             <p>Designed and Developed with passion.</p>
+
         </div>
+
     </footer>
 
-     
-<script>
-    const menuToggle = document.getElementById("menu-toggle");
-    const navLinks = document.getElementById("nav-links");
+    <!-- Hamburger Menu JavaScript -->
+    <script>
 
-    menuToggle.addEventListener("click", function () {
-        navLinks.classList.toggle("active");
+        const menuToggle = document.getElementById("menu-toggle");
 
-        const isExpanded = navLinks.classList.contains("active");
-        menuToggle.setAttribute("aria-expanded", isExpanded);
-        menuToggle.setAttribute(
-            "aria-label",
-            isExpanded ? "Close navigation menu" : "Open navigation menu"
-        );
+        const navLinks = document.getElementById("nav-links");
 
-        menuToggle.textContent = isExpanded ? "✕" : "☰";
-    });
-</script>
+        menuToggle.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+            const isExpanded = navLinks.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isExpanded);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isExpanded ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuToggle.textContent = isExpanded ? "✕" : "☰";
+
+        });
+
+    </script>
 
 </body>
 </html>
