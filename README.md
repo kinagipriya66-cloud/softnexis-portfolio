@@ -78,3 +78,14 @@ Contact details, LinkedIn profile and a demonstration contact form.
 ## 📌 Internship
 
 Project developed as part of the SoftNexis Full Stack Web Development Internship – Task 1.
+
+## 📸 Website Screenshots
+
+### Home Page
+![Home Page](images/home.png)
+
+### About Page
+![About Page](images/about.png)
+
+### Contact Page
+![Contact Page](images/contact.png)
